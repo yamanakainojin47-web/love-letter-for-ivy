@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MERRY CHRISTMAS TO MY BABY IVY 💖</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+/* ====== Background ====== */
+.bg-photos {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(
+    rgba(255,182,193,0.5),
+    rgba(255,182,193,0.5)
+  );
+  background-size: cover;
+  background-position: center;
+  z-index: -1;
+  filter: blur(2px) brightness(0.9);
+}.bg-photos {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(
+    rgba(255,182,193,0.5),
+    rgba(255,182,193,0.5)
+  );
+  background-size: cover;
+  background-position: center;
+  z-index: -1;
+  filter: blur(2px) brightness(0.9);
+}
+
+/* ====== General ====== */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ffb6c1, #fcd1d1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* ====== Floating hearts/words ====== */
+.hearts {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.heart, .word {
+  position: absolute;
+  white-space: nowrap;
+  font-weight: 600;
+  text-shadow: 0 0 8px rgba(255,255,255,0.8);
+  animation: floatUp linear infinite;
+}
+
+.heart { font-size: 22px; color: rgba(255,105,180,0.9); }
+.word { font-size: 16px; color: rgba(255,70,140,0.85); text-shadow: 0 0 6px rgba(255,255,255,0.6); }
+
+@keyframes floatUp {
+  from { transform: translateY(100vh); opacity: 1; }
+  to { transform: translateY(-10vh); opacity: 0; }
+}
+
+/* ====== Card ====== */
+.card {
+  z-index: 1;
+  background: rgba(255,255,255,0.35);
+  backdrop-filter: blur(18px);
+  padding: 35px;
+  border-radius: 30px;
+  width: 90%;
+  max-width: 420px;
+  text-align: center;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.25);
+  animation: glow 3s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from { box-shadow: 0 0 25px rgba(255,105,180,0.4); }
+  to { box-shadow: 0 0 45px rgba(255,105,180,0.8); }
+}
+
+h1 { font-family: 'Great Vibes', cursive; font-size: 3rem; color: #b83280; }
+p { color: #5a2a41; font-size: 0.95rem; }
+button {
+  margin-top: 15px;
+  padding: 14px 30px;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #ff5fa2, #ff85b3);
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 10px 20px rgba(255,95,162,0.5);
+}
+.hidden { display: none; }
+#letter { white-space: pre-wrap; margin-top: 15px; color: #7a214a; font-size: 0.95rem; }
+.countdown { margin-top: 10px; font-size: 0.85rem; color: #7a214a; }
+.music-btn { background: none; border: none; color: #b83280; margin-top: 10px; cursor: pointer; text-decoration: underline; }
+</style>
+</head>
+
+<body>  
+<div class="bg-photos"></div>
+
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="hearts" id="hearts"></div>
+
+<div class="card">
+
+<!-- 🔐 PASSWORD SCREEN -->
+<div id="lock">
+  <h1>For my baby Ivy 🥰💖</h1>
+  <p>Enter the secret password 💌</p>
+  <input id="password" type="password" placeholder="PASSWORD MUNA 😛😉"
+    style="padding:10px;border-radius:20px;border:none;width:80%;">
+  <br>
+  <button onclick="unlock()">Unlock 💕</button>
+</div>
+
+<!-- 💌 LOVE LETTER -->
+<div id="content" class="hidden">
+  <h1>My babyloves 🥰💞</h1>
+
+  <div id="letter">
+💌 My Dearest Ivy,
+
+Merry Christmas and HAPPY NEW YEAR, my love.
+As we know, I'm broke as always, I don't have money to spoil you and even buy you something luxurious and valuable.
+But I made this little world just for you because you deserve something soft, warm, and full of love. I put my effort and time here I hope you like it^^
+
+Every heart floating here is a reminder of how much I love you! and this Christmass, I hope you enjoy every bit of time and moment with your family, 
+I want you to cherish every moment with your love ones, and as this year 2025 ends, I hope you've learned alat from your mistakes and to our mistakes
+in terms of our relationship. I'm seeing you low and high and at mid, but I'm still here even though I don't like how you act when you're on low but that's okay
+I saw you being greater and greater everytime and I love that, pls baby, be strong, stay strong be the best version of yourself, you dont need someone to be good
+you need to trust yourself and always continue to live even though the world feels like falling apart. You're going great baby ko! I saw it all. Keep going!! I'm always
+here to support you! I'm always proud of you my baby! I love you Soo much my love! 🥰🥰 May this coming year filled with honesty improvement and make our relationship stronger and better! Stay W 
+Even on quiet days, even when things feel heavy,
+please remember this:
+
+You are loved. 💞
+You are chosen.🥰
+You are my favorite person. 😍
+
+
+
+Always yours,
+— Shan 💖
+  </div>
+
+  <div class="countdown" id="countdown"></div>
+
+  <button onclick="megaExplosion(); showFinalName()">Click me >< I love you 💙</button>
+  <br>
+  <button class="music-btn" onclick="toggleMusic()">🎵 Play / Pause Music</button>
+</div>
+
+</div>
+
+<script>
+// ===== PASSWORD =====
+const SECRET = "iloveyoushan";
+const music = document.getElementById("bgMusic");
+
+function unlock() {
+  if (document.getElementById("password").value.toLowerCase() === SECRET) {
+    document.getElementById("lock").style.display = "none";
+    document.getElementById("content").classList.remove("hidden");
+    music.play();
+  } else {
+    alert("Wrong password 😭 Try again 😛 hint: do you love me? 😝");
+  }
+}
+
+function toggleMusic() {
+  music.paused ? music.play() : music.pause();
+}
+
+// ===== Floating hearts and words =====
+const hearts = document.getElementById("hearts");
+const words = [
+  "I love you Ivy! 💖", "Happy holidays pookie!", "😛", "MY POOKIE", 
+  "OUR 644 DAY!!", "MWWWWWWWAAAAAAPPPHHSS", "Merry Christmas baby🎄",
+  "Always you 💞", "kiss meee!!!!", "I MISSS YOUU!!!", "MWWWWWWWWAAPPPPSS !!!", "My favorite person", "Forever us 💍", "(⁠づ⁠￣⁠ ⁠³⁠￣⁠)⁠づ", "(⁠っ⁠.⁠❛⁠ ⁠ᴗ⁠ ⁠❛⁠.⁠)⁠っ",  "Only you 💘"
+];
+const explosionWords = [
+  "I love you 💙", "MWWWWWWWAAAAAAPPPHHSS", "Ivy 💖", "Forever us",
+  "Always you", "My favorite person", "💙💙💙", "You & Me"
+];
+
+// Background floating words
+setInterval(() => {
+  const w = document.createElement("div");
+  w.className = "word";
+  w.innerText = words[Math.floor(Math.random()*words.length)];
+  w.style.left = Math.random()*100+"vw";
+  w.style.animationDuration = 5 + Math.random()*4 + "s";
+  hearts.appendChild(w);
+  setTimeout(() => w.remove(), 9000);
+}, 1200);
+
+// Background floating hearts
+setInterval(() => {
+  const h = document.createElement("div");
+  h.className = "heart";
+  h.innerText = Math.random() > 0.5 ? "💖" : "💘";
+  h.style.left = Math.random()*100+"vw";
+  h.style.animationDuration = 4 + Math.random()*3 + "s";
+  hearts.appendChild(h);
+  setTimeout(() => h.remove(), 7000);
+}, 350);
+
+// ===== LOVE EXPLOSION =====
+function megaExplosion() {
+  const edges = ["center", "top", "bottom", "left", "right"];
+
+  for (let i = 0; i < 120; i++) {
+    const h = document.createElement("div");
+    h.className = "heart";
+
+    // 50% chance for heart or word
+    if (Math.random() > 0.5) {
+      h.innerText = "💙";
+    } else {
+      h.innerText = explosionWords[Math.floor(Math.random() * explosionWords.length)];
+      h.style.fontSize = "14px";
+    }
+
+    let startX, startY;
+
+    const edge = edges[Math.floor(Math.random() * edges.length)];
+
+    if (edge === "center") {
+      startX = window.innerWidth / 2;
+      startY = window.innerHeight / 2;
+    } else if (edge === "top") {
+      startX = Math.random() * window.innerWidth;
+      startY = -30;
+    } else if (edge === "bottom") {
+      startX = Math.random() * window.innerWidth;
+      startY = window.innerHeight + 30;
+    } else if (edge === "left") {
+      startX = -30;
+      startY = Math.random() * window.innerHeight;
+    } else {
+      startX = window.innerWidth + 30;
+      startY = Math.random() * window.innerHeight;
+    }
+
+    h.style.left = startX + "px";
+    h.style.top = startY + "px";
+
+    // random target somewhere on screen
+    const targetX = Math.random() * window.innerWidth;
+    const targetY = Math.random() * window.innerHeight;
+
+    h.animate([
+      { transform: "translate(0,0)", opacity: 1 },
+      { transform: `translate(${targetX - startX}px, ${targetY - startY}px)`, opacity: 0 }
+    ], {
+      duration: 2500 + Math.random() * 1500,
+      easing: "ease-out"
+    });
+
+    hearts.appendChild(h);
+    setTimeout(() => h.remove(), 5000);
+  }
+}
+
+// ===== FINAL NAME =====
+function showFinalName(){
+  const finalName = document.createElement("div");
+  finalName.innerText = "Merry Christmas BABY IVY 🥰";
+  finalName.style.position = "fixed";
+  finalName.style.top = "50%";
+  finalName.style.left = "50%";
+  finalName.style.transform = "translate(-50%,-50%)";
+  finalName.style.fontSize = "5rem";
+  finalName.style.color = "#ff5fa2";
+  finalName.style.fontFamily = "'Great Vibes', cursive";
+  finalName.style.textShadow = "0 0 15px rgba(255,95,162,0.8)";
+  finalName.style.opacity = 0;
+  finalName.style.zIndex = 9999;
+  document.body.appendChild(finalName);
+
+  // Animate fade in + pulse
+  finalName.animate([
+    {opacity:0, transform:"translate(-50%, -50%) scale(0.8)"},
+    {opacity:1, transform:"translate(-50%, -50%) scale(1.2)"},
+    {opacity:1, transform:"translate(-50%, -50%) scale(1)"}
+  ],{ duration:2000, easing:"ease-out", fill:"forwards" });
+
+  setTimeout(()=>{
+    finalName.animate([{opacity:1},{opacity:0}], {duration:1500, fill:"forwards"});
+    setTimeout(()=>finalName.remove(),1600);
+  },3000);
+}
+
+// ===== COUNTDOWN =====
+const startDate = new Date("2024-03-28"); // adjust to your actual start date
+setInterval(()=>{
+  const diff = Date.now() - startDate;
+  const days = Math.floor(diff / (1000*60*60*24));
+  document.getElementById("countdown").innerText = `It’s been ${days} days since this love started 💞`;
+},1000);
+
+// 🖼️ Background photo slideshow
+const photos = [
+  "photo1.jpg",
+  "photo2.jpg",
+  "photo3.jpg",
+  "photo4.jpg"
+];
+
+const bg = document.querySelector(".bg-photos");
+
+setInterval(() => {
+  const randomPhoto = photos[Math.floor(Math.random() * photos.length)];
+  bg.style.backgroundImage =
+    `linear-gradient(rgba(255,182,193,0.5), rgba(255,182,193,0.5)), url("${randomPhoto}")`;
+}, 5000);
+</script>
+</body>
+</html>
